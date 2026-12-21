@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4v — 2026-12-22
+
+- Updated site theme to the blue Portal look with Inter Tight typography.
+
 ## 0.3v — 2026-11-21
 
 - Enhanced visual layout for System logs.
